@@ -16,7 +16,7 @@ Full Stack Developer from Hyderabad, passionate about building secure, scalable 
 ![](https://github-profile-trophy.vercel.app/?username=Akash000-ui&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
-The only source of knowledge is Experience.
+## The only source of knowledge is Experience.
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Akash000-ui&limit=5&theme=dark&combine_all_yearly_contributions=true)
